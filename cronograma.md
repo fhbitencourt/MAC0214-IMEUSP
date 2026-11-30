@@ -27,5 +27,3 @@ A lista de atividades para o mês inclui:
 Participar de 2 contests ao vivo (4h30) e realizar 2 simulados focando em não travar por nervosismo no final da competição (4h30). Upsolving dos 4 contests, focando exclusivamente no primeiro problema que você não conseguiu resolver na prova (4 x 2h = 8h). Resolução de 5 exercícios densos de rating 1400-1500 da aba Problemset do Codeforces, onde a exigência de observações matemáticas é alta, destinando 1h15 para cada (6h15).
 
 Contests (4h30) + Simulados (4h30) + Upsolving (8h) + Exercícios (6h15) = 23h15
-
-Disclaimer 1: Os exercícios que não forem resolvidos individualmente no mês, ou seja, fora de contests online não entrarão no cálculo de horas.
